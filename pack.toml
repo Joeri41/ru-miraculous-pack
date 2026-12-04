@@ -1,0 +1,12 @@
+name = "Ru Miraculous - Server Edition"
+version = "2026.12.04.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "5e9f3ea0b32d836d3052b070a8509c95827c8014b22a50f93f98b20314caf211"
+
+[versions]
+minecraft = "1.20.1"
+forge = "47.4.28"

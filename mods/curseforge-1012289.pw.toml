@@ -1,0 +1,12 @@
+name = "Nastia`s Miracle Stones"
+filename = "nastias-miracle-stones-2.2-Additions_Update.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/10022/195/nastias-miracle-stones-2.2-Additions_Update.jar"
+hash-format = "sha1"
+hash = "f58836e05bec4888246d2d006b41d933084f65ad"
+
+[update.curseforge]
+file-id = 10022195
+project-id = 1012289

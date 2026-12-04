@@ -1,0 +1,12 @@
+name = "Another Miracle Addon"
+filename = "another_miracle_addon-Bugfix-1.0.2.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9461/401/another_miracle_addon-Bugfix-1.0.2.jar"
+hash-format = "sha1"
+hash = "cc0a215f8d446e529d276af42504123af45b4394"
+
+[update.curseforge]
+file-id = 9461401
+project-id = 1688720

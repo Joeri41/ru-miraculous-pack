@@ -1,0 +1,12 @@
+name = "FTB Ultimine (NeoForge)"
+filename = "ftb-ultimine-forge-2001.1.8.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/7880/472/ftb-ultimine-forge-2001.1.8.jar"
+hash-format = "sha1"
+hash = "c2a1eb72c36ad067faafbff4e1618c4db906de74"
+
+[update.curseforge]
+file-id = 7880472
+project-id = 386134

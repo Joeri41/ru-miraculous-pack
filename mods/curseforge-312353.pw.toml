@@ -1,0 +1,12 @@
+name = "Artifacts"
+filename = "artifacts-forge-9.5.20.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9773/756/artifacts-forge-9.5.20.jar"
+hash-format = "sha1"
+hash = "b4c61542d49b300b76141a3645dbc472aaa092a2"
+
+[update.curseforge]
+file-id = 9773756
+project-id = 312353

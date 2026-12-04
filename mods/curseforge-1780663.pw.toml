@@ -1,0 +1,12 @@
+name = "Fury's Akumatized"
+filename = "Furys_Akumatized-1.5.29.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9648/424/Furys_Akumatized-1.5.29.jar"
+hash-format = "sha1"
+hash = "2f481156e936dbc668275c4d030dec1ddddc2d84"
+
+[update.curseforge]
+file-id = 9648424
+project-id = 1780663

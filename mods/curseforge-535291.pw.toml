@@ -1,0 +1,12 @@
+name = "MCA Reborn [Fabric/Forge]"
+filename = "minecraft-comes-alive-7.7.3-1.20.1-universal.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9963/464/minecraft-comes-alive-7.7.3-1.20.1-universal.jar"
+hash-format = "sha1"
+hash = "758ab0a8040e69a71c28ff81c302800faa12d2b4"
+
+[update.curseforge]
+file-id = 9963464
+project-id = 535291

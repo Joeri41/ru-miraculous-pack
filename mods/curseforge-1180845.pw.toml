@@ -1,0 +1,12 @@
+name = "Arrzee's Superhero Multiverse"
+filename = "arrzenhanced-3.0.3.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9326/479/arrzenhanced-3.0.3.jar"
+hash-format = "sha1"
+hash = "aabd5386ff47b3eda67dfd4e9c2632052f00fed7"
+
+[update.curseforge]
+file-id = 9326479
+project-id = 1180845

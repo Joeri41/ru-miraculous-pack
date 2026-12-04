@@ -1,0 +1,12 @@
+name = "The Lost Cities"
+filename = "lostcities-1.20-7.5.9.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9730/699/lostcities-1.20-7.5.9.jar"
+hash-format = "sha1"
+hash = "0a706c2f3590d14457aee9f58d104ab18e621db5"
+
+[update.curseforge]
+file-id = 9730699
+project-id = 269024

@@ -1,0 +1,12 @@
+name = "Palladium 🐿️"
+filename = "palladium-4.5.10-1.20.1-forge.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9461/665/palladium-4.5.10-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "0cf9323a3a8b245295b0890f3ac39253b161f33c"
+
+[update.curseforge]
+file-id = 9461665
+project-id = 963363

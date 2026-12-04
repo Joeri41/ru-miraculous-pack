@@ -1,0 +1,316 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/curseforge-1688720.pw.toml"
+hash = "01bb3d58c20815d10a680ec3b0491edd9a132a34299038dbe622ce73795f8fbf"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-248787.pw.toml"
+hash = "3d588cbc9dbb1faf752196c1eae38d248b998c421872d9a96299209e52694f5b"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-419699.pw.toml"
+hash = "0e071e1f872579baf1109a2f33147b69c4ed1fc42633208f6d2cc72f03e693eb"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-1180845.pw.toml"
+hash = "457870a162b1caf8cb68e2b1e3e3ab12a25bf64c6111c751e088933a124b1064"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-312353.pw.toml"
+hash = "0fc0c5746a5af6b41003500b7606ce426ab85c4689ca9ea035d4c117d5056ce8"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-233258.pw.toml"
+hash = "9c7ce30254d247d9bda41c0269ba3241c0f29bf7edfa2a101a033207306d8bc1"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-531761.pw.toml"
+hash = "aef64bd75469ad933f709756287f90820afe0f58241e2c181e0a0b67a263dbcc"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-623373.pw.toml"
+hash = "cad28220aeac06260c3ffa9f715dd21128aeba594c7378b48e454a59fd558aa2"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-485681.pw.toml"
+hash = "e050970af2e56bdef535e76e89be032c584105ab02e11a152b90d40aad299cc1"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-348521.pw.toml"
+hash = "278a6fd71db7b1405016dc5ab8d39471dc0417c9472076db64a352ab6eae691b"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-250398.pw.toml"
+hash = "c45dbe64a8e1a50d6f7980fdb3c9456d48dab67888e1fbda8ca7588f9dd11b1e"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-316582.pw.toml"
+hash = "5c2911935e7f0f3a616faec06853a63e0e4288170767f245634195203021f46a"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-272335.pw.toml"
+hash = "37655f80b0d3aaad346815b1a82e83e1462a0725c3f8c253d158dc71345fa4cd"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-309927.pw.toml"
+hash = "855973465460c5072dd6bf4e818a201fe325c0f3de7d55c08fdefad33a11b93b"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-1052708.pw.toml"
+hash = "b03ce3664185d04f4c4b43b4382c40251976e57d793d8ea0020e34f20fa3eae6"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-1180882.pw.toml"
+hash = "8ba3848d7281e293a4747f5e6c972334dac47aa2e09d1d90e30f6083cec3f39b"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-232131.pw.toml"
+hash = "c95d198037d789c06fbe3d725423569584e7f3ba4db9283ebcbdf0cc0418669f"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-1532800.pw.toml"
+hash = "9eead3c95e5de8842cec9588a0333580fa35778bd518f4fb34eb9e0df8e5d7ef"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-442508.pw.toml"
+hash = "b8671f8af20ed950e295ba72e0154b3280df736c279472670f820b462f384ff6"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-908741.pw.toml"
+hash = "3c3ede279e409f5a054b81468e4620f04031497952aa8164824e827daa3cdb9c"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-491794.pw.toml"
+hash = "0fab5d82f0db6617c098dda9f5d99a64c7e87b98d153ec4e13fded0b121353d2"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-429235.pw.toml"
+hash = "61810a85d5bf9d28aa09ab63dc5ae7156c077b180e765849e57026d8fefe9dab"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-410811.pw.toml"
+hash = "42804f2774af518d10dc49ba00acb11dd2cb8cc2367afef5ca0d5fc563bd07f6"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-404465.pw.toml"
+hash = "c75f8aa5f745cd1e30acde5d4b026aa1daf5b9b805d116246a15d9b1658a4f5b"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-289412.pw.toml"
+hash = "901e4834515a18af4c57216914b0fca9fd9b6b687680ed6ec0bf6bbfbfad02a2"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-404468.pw.toml"
+hash = "3afb224ac00227dbe5e68a1a2449e8b574f5d353b9f6014a763b9fa0a828fd5b"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-386134.pw.toml"
+hash = "b8be0f89c2df2e528621b5c15270232ecde40b2c5688a4ae6cc1760d1031ad7f"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-1780663.pw.toml"
+hash = "4440d2ab6e373e84a32917e82a4235dbd7593614f5cf679340e52163f237b8ce"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-388172.pw.toml"
+hash = "07acca5773cff21ed8e1bd350a830fe64253afefe8de7eb4459476867e389f59"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-1492763.pw.toml"
+hash = "b5410fc30b264c9fdfa3dc38bbc9ce13d9d2f817c96267628640c5488742144b"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-855414.pw.toml"
+hash = "ec175f15ec0dafcc4e62689ded6c81a8dd3ba8344fe38ee9864e5f24291ad145"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-324717.pw.toml"
+hash = "bf420797ec8e2c03cc0c78c20f87eca035ab217500c7c05999da750dd6bbcca9"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-238222.pw.toml"
+hash = "12dfe34f8af90a1da8ac4933d0a0fa6c3e5ef7a11fb3605287d668938c7aeb2e"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-682065.pw.toml"
+hash = "d5d8e8f30e19e411647c24ad4b67602c28c3362421cf1d52668ff47837b48dc7"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-238086.pw.toml"
+hash = "1a4726cf5e54c2831f0e74c10b8073a7ad1635e9668344a740324d2adae0f635"
+metafile = true
+
+[[files]]
+file = "mods/modrinth-1540544.pw.toml"
+hash = "fe994f11f29fe69dbcb403b44161b42f25685354a07189963031210e57de4891"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-551586.pw.toml"
+hash = "db05475ac23deefce9ccd44804103ae25323e07eb622c310db939a5eb96fffe8"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-1001614.pw.toml"
+hash = "967f6dc63d3adcbfeb84301212dd48706c135bfe19a61a97cf067b6b76b4f8cc"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-570630.pw.toml"
+hash = "afcd777105578eff1ecbbbdcc512f4359dffea54536576a7cd8831b17c2f0fac"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-361276.pw.toml"
+hash = "5c1a45ee450e07536e1fbac73967a87b9d1ed526ea9c85c75f28345bc4b30f96"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-269024.pw.toml"
+hash = "d495cce8cf7d4be64730c8c3eee924d1a427606929cf2e792acc268460788ff7"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-1843833.pw.toml"
+hash = "f5043373a498ab5954f816b664ef09483ba95395114ab4a75990ef6779d0af2c"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-535291.pw.toml"
+hash = "139168e7f02f2f04c9cb0aead99150d35488eb84cc473963107f87993f9630aa"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-60089.pw.toml"
+hash = "a3af45476bbb1022dcfd93ae994993407c8dfc8bed1df419b16404b8cdb87494"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-1012289.pw.toml"
+hash = "721fa34ab4de8dab137c23f0099051768223c7a91b4f33341242974c0ac40a77"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-252848.pw.toml"
+hash = "ee1d01347b46663082cfecf527305db7647337ccba09ee5e6d518cd622fe6c95"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-636608.pw.toml"
+hash = "9125871804394bf0832e19122eb85853c60d2906d6f9580b4f989293c000f65a"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-963363.pw.toml"
+hash = "6088a2ff046d695fa52228fd31730e1d0b6fe927200c205e51cc7d0d7b7a9222"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-319596.pw.toml"
+hash = "0231e8d44c752e2db7706d9f278e1faca025452146d921572d9a879297e39f18"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-658587.pw.toml"
+hash = "3652555cbc264e5ab43e2b0d961e5a6dc5e93699c99f1cdbeb3e56ba0626f5a4"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-416294.pw.toml"
+hash = "31a7d79035dbe5bce04126c80fbaf22711672178956d4061aab765a2cd36609f"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-858542.pw.toml"
+hash = "8c8cb7b52bd9cd29f27288b34f3c7d99ecfedec05033464acc459fc00262bc99"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-583228.pw.toml"
+hash = "13bc3aa55915c478105c56ae6f83a82923c60674165bc8fc02f302e0ab6e9128"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-422301.pw.toml"
+hash = "3621252a772659295da14dedbe782c734798bbd323977c73e92a152772fba538"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-618298.pw.toml"
+hash = "1ad373e50fa15d684e015fda2bb83562ab86bb604fe020f30946cb772745ac1d"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-361579.pw.toml"
+hash = "650c455e3e74abcb28b6fcd13e263527385c256b9c8829bd2ce2ee8d831371d0"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-1368267.pw.toml"
+hash = "186fbdc1c2e61b2d7b0ec4beecfdd838d5e5985ea8bccf7fc35893df046ce465"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-1579894.pw.toml"
+hash = "61a9a75423b1dbab175277e2b0660a518fef35b985e5860d1d8efd28e6db52e5"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-416089.pw.toml"
+hash = "d531a869f027cf81d013112395169ce91e4c44fc3918d858660096cd5de5fa0b"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-245755.pw.toml"
+hash = "70dc86846663327c6f059a436ec2c82b9e5731bb2c5f22d7848e92edd5bf9108"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-263420.pw.toml"
+hash = "9f04b5fbfe2a27bb484469550f58d70afb0fcbae6ebcec27c1fee114c8099537"
+metafile = true
+
+[[files]]
+file = "mods/curseforge-317780.pw.toml"
+hash = "064508a4ac1ad8497b53c636228a4abfc693de729b2b403a3da507be7da01bdb"
+metafile = true
+
+[[files]]
+file = "resourcepacks/curseforge-1664650.pw.toml"
+hash = "25318df68fe49ea31b4483aa79400fb752b2645c6b413f75aae8f7980d23592a"
+metafile = true

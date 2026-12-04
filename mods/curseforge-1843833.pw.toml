@@ -1,0 +1,12 @@
+name = "MCA Village Festivals"
+filename = "mcafestivals-1.20.1-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9942/910/mcafestivals-1.20.1-1.0.0.jar"
+hash-format = "sha1"
+hash = "7d88f7a1173097813eff503a16466c8568a3c020"
+
+[update.curseforge]
+file-id = 9942910
+project-id = 1843833

@@ -1,0 +1,12 @@
+name = "Deku's Forgotten Secrets"
+filename = "dekus_forgotten_secrets-1.4.1-forge-1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9312/664/dekus_forgotten_secrets-1.4.1-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "6f5371cf2b7a5a5e7a048fa62738f304e3e8f313"
+
+[update.curseforge]
+file-id = 9312664
+project-id = 1532800

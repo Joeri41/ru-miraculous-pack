@@ -1,0 +1,12 @@
+name = "Unk's Unifies"
+filename = "unks_unifies-1.3.0.1-HOTFIX-forge-1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9477/176/unks_unifies-1.3.0.1-HOTFIX-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "9aade0d769834b54d79e2775b38ceb7c7b29904c"
+
+[update.curseforge]
+file-id = 9477176
+project-id = 1579894

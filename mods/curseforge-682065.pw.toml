@@ -1,0 +1,12 @@
+name = "Kleiders Custom Renderer API"
+filename = "kleiders_custom_renderer-7.4.3-forge-1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9973/512/kleiders_custom_renderer-7.4.3-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "5e1ec1f466e11d39e7ee9b1b7b05d2f1a972bd80"
+
+[update.curseforge]
+file-id = 9973512
+project-id = 682065
